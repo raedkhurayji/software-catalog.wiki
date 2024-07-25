@@ -4,7 +4,8 @@ Redis is in-memory data structure project implementing a distributed, in-memory 
 License Type
 BSD 3-clause
 
-code:5.7.1.2
+Code:
+5.7.1.2
 
 Download:
 http://redis.io/
