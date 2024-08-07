@@ -8,4 +8,4 @@ Code:
 5.7.1.2
 
 Download:
-http://redis.io/
+https://redis.io/downloads/
